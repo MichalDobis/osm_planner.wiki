@@ -1,9 +1,8 @@
-#ROS OpenStreetMap Planner
 Experimental ROS package for finding path on OpenStreetMap using dijkstra algorithm. This package include:<br>
 1. Library for parsing OSM<br>
 2. Library for Dijkstra pathfinder<br>
-3. Executable node for path planning<br>
-4. Global planner plugin for navigation stack<br>
+3. Executable node for path planning (branch without_nav_core)<br>
+4. Global planner plugin for navigation stack (branch master)<br>
 5. Visualization<br>
 
 Example video: [simulation of navigation on the OpenStreetMap](https://www.youtube.com/watch?v=p1wW5IAXm70&feature=youtu.be)
